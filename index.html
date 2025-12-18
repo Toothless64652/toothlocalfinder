@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LocalFinder | Nearby Services Marketplace</title>
+    <meta
+      name="description"
+      content="LocalFinder helps you discover trusted local providers for home, tutoring, repairs, and more."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <div>
+          <h1>LocalFinder</h1>
+          <p>Discover trusted helpers right in your neighborhood.</p>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+          🌙
+        </button>
+      </header>
+
+      <section class="controls">
+        <label class="visually-hidden" for="searchInput">Search providers</label>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search by name or skill..."
+          autocomplete="off"
+        />
+
+        <label class="visually-hidden" for="categoryFilter">Filter by category</label>
+        <select id="categoryFilter">
+          <option value="all">All categories</option>
+        </select>
+      </section>
+
+      <section class="notice">
+        <span id="resultsCount">0</span> providers available · <span id="favoritesCount">0 favorites</span>
+      </section>
+
+      <section class="grid" id="servicesGrid" aria-live="polite"></section>
+    </main>
+
+    <template id="serviceCardTemplate">
+      <article class="card">
+        <div class="card-top">
+          <div>
+            <h2 class="card-name"></h2>
+            <p class="card-category"></p>
+          </div>
+          <button class="favorite-btn" type="button" aria-label="Favorite provider">♡</button>
+        </div>
+        <div class="card-rating"></div>
+        <p class="card-description"></p>
+        <div class="card-contact">
+          <a class="card-phone" href=""></a>
+          <a class="card-email" href=""></a>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
+

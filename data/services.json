@@ -1,0 +1,76 @@
+[
+  {
+    "id": "svc-001",
+    "name": "BrightSpark Tutoring",
+    "category": "Tutoring",
+    "rating": 4.9,
+    "description": "Math and science tutoring for middle and high school students.",
+    "phone": "+1 (555) 210-4411",
+    "email": "hello@brightspark.com"
+  },
+  {
+    "id": "svc-002",
+    "name": "GreenThumb Gardens",
+    "category": "Landscaping",
+    "rating": 4.7,
+    "description": "Weekly yard care, seasonal cleanup, and custom planters.",
+    "phone": "+1 (555) 888-1144",
+    "email": "support@greenthumb.com"
+  },
+  {
+    "id": "svc-003",
+    "name": "PureFlow Plumbing",
+    "category": "Plumbing",
+    "rating": 4.8,
+    "description": "Emergency pipe repairs, fixture installs, water heater maintenance.",
+    "phone": "+1 (555) 771-2200",
+    "email": "service@pureflowplumb.com"
+  },
+  {
+    "id": "svc-004",
+    "name": "SparkSafe Electric",
+    "category": "Electrical",
+    "rating": 4.6,
+    "description": "Home wiring, breaker upgrades, and lighting design.",
+    "phone": "+1 (555) 663-9090",
+    "email": "contact@sparksafe.com"
+  },
+  {
+    "id": "svc-005",
+    "name": "CityStride Fitness",
+    "category": "Wellness",
+    "rating": 4.5,
+    "description": "Personal training sessions in-home or in-park.",
+    "phone": "+1 (555) 430-5566",
+    "email": "coach@citystride.fit"
+  },
+  {
+    "id": "svc-006",
+    "name": "HomeGlow Cleaners",
+    "category": "Cleaning",
+    "rating": 4.9,
+    "description": "Eco-friendly home cleaning with flexible schedules.",
+    "phone": "+1 (555) 320-9988",
+    "email": "book@homeglowclean.com"
+  },
+  {
+    "id": "svc-007",
+    "name": "FixFast Tech",
+    "category": "IT Support",
+    "rating": 4.4,
+    "description": "Laptop repair, smart home setup, and Wi-Fi troubleshooting.",
+    "phone": "+1 (555) 702-7744",
+    "email": "help@fixfast.tech"
+  },
+  {
+    "id": "svc-008",
+    "name": "BrightNest Painting",
+    "category": "Painting",
+    "rating": 4.7,
+    "description": "Interior refreshes with low-VOC paints and tidy crews.",
+    "phone": "+1 (555) 912-6677",
+    "email": "quote@brightnestpaint.com"
+  }
+]
+
+
